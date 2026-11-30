@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="264" viewBox="0 0 412 264" role="img" aria-label="htop-style system monitor: two cores pinned at 100% busy-polling for the feed and market maker, plus risk engine, order gateway, options flow, backtester and recorder processes">
+<title>htop-style system monitor: two cores pinned at 100% busy-polling for the feed and market maker, plus risk engine, order gateway, options flow, backtester and recorder processes</title>
+<style>
+text{font-family:ui-monospace,'JetBrains Mono','Fira Code','Cascadia Code',Consolas,Menlo,'Courier New',monospace}
+.o{animation:show .25s ease-out both}
+.f{animation:show .35s ease-out both}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.blink{animation:blink 1.05s step-end infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.grow{animation:grow .7s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:0 50%}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pop{animation:pop .5s ease-out both;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
+</style>
+<defs><clipPath id="win"><rect width="412" height="264" rx="10"/></clipPath><pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".22"/></pattern></defs>
+<g clip-path="url(#win)">
+<rect width="412" height="264" fill="#0a0e14"/>
+<rect width="412" height="30" fill="#0f151d"/>
+<line x1="0" y1="30.5" x2="412" y2="30.5" stroke="#223040"/>
+</g>
+<rect x=".5" y=".5" width="411" height="263" rx="10" fill="none" stroke="#223040"/>
+<text x="16.0" y="19.5" font-size="11.5" fill="#ffb02e" font-weight="700" letter-spacing="1.6">HTOP ▸ qt-box</text>
+<text x="396.0" y="19.5" font-size="10.5" fill="#728196" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>load 2.41 1.97 1.88</text>
+<text x="396.0" y="19.5" font-size="10.5" fill="#728196" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>load 2.37 1.98 1.88</text>
+<text x="396.0" y="19.5" font-size="10.5" fill="#728196" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>load 2.52 2.01 1.89</text>
+<text x="16.0" y="50.0" font-size="9.5" fill="#4cc9f0" font-weight="700">0</text>
+<text x="26.0" y="50.0" font-size="9.5" fill="#728196">[</text>
+<text x="162.0" y="50.0" font-size="9.5" fill="#728196">]</text>
+<rect x="38" y="42.5" width="21.0" height="8" fill="#1fd48c" fill-opacity=".75"><animate attributeName="width" values="21.0;69.5;14.3;52.5;21.0" dur="4.3s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="16.0" y="64.0" font-size="9.5" fill="#4cc9f0" font-weight="700">1</text>
+<text x="26.0" y="64.0" font-size="9.5" fill="#728196">[</text>
+<text x="162.0" y="64.0" font-size="9.5" fill="#728196">]</text>
+<rect x="38" y="56.5" width="22.3" height="8" fill="#1fd48c" fill-opacity=".75"><animate attributeName="width" values="22.3;71.9;19.8;48.4;22.3" dur="5.4s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="16.0" y="78.0" font-size="9.5" fill="#4cc9f0" font-weight="700">2</text>
+<text x="26.0" y="78.0" font-size="9.5" fill="#728196">[</text>
+<text x="162.0" y="78.0" font-size="9.5" fill="#728196">]</text>
+<rect x="38" y="70.5" width="120.0" height="8" fill="#ff5a6e" fill-opacity=".75"><animate attributeName="width" values="120.0;120.0;120.0;120.0;120.0" dur="5.4s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="42.0" y="78.0" font-size="7.5" fill="#0a0e14" font-weight="700">busy-poll</text>
+<text x="196.0" y="78.0" font-size="8.5" fill="#ff5a6e" text-anchor="end">100%</text>
+<text x="16.0" y="92.0" font-size="9.5" fill="#4cc9f0" font-weight="700">3</text>
+<text x="26.0" y="92.0" font-size="9.5" fill="#728196">[</text>
+<text x="162.0" y="92.0" font-size="9.5" fill="#728196">]</text>
+<rect x="38" y="84.5" width="120.0" height="8" fill="#ff5a6e" fill-opacity=".75"><animate attributeName="width" values="120.0;120.0;120.0;120.0;120.0" dur="5.5s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="42.0" y="92.0" font-size="7.5" fill="#0a0e14" font-weight="700">busy-poll</text>
+<text x="196.0" y="92.0" font-size="8.5" fill="#ff5a6e" text-anchor="end">100%</text>
+<text x="214.0" y="50.0" font-size="9.5" fill="#4cc9f0" font-weight="700">4</text>
+<text x="224.0" y="50.0" font-size="9.5" fill="#728196">[</text>
+<text x="360.0" y="50.0" font-size="9.5" fill="#728196">]</text>
+<rect x="236" y="42.5" width="18.7" height="8" fill="#1fd48c" fill-opacity=".75"><animate attributeName="width" values="18.7;60.8;11.9;21.5;18.7" dur="4.1s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="214.0" y="64.0" font-size="9.5" fill="#4cc9f0" font-weight="700">5</text>
+<text x="224.0" y="64.0" font-size="9.5" fill="#728196">[</text>
+<text x="360.0" y="64.0" font-size="9.5" fill="#728196">]</text>
+<rect x="236" y="56.5" width="23.6" height="8" fill="#1fd48c" fill-opacity=".75"><animate attributeName="width" values="23.6;32.9;65.5;31.0;23.6" dur="4.3s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="214.0" y="78.0" font-size="9.5" fill="#4cc9f0" font-weight="700">6</text>
+<text x="224.0" y="78.0" font-size="9.5" fill="#728196">[</text>
+<text x="360.0" y="78.0" font-size="9.5" fill="#728196">]</text>
+<rect x="236" y="70.5" width="23.1" height="8" fill="#1fd48c" fill-opacity=".75"><animate attributeName="width" values="23.1;71.4;10.2;46.9;23.1" dur="5.1s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="214.0" y="92.0" font-size="9.5" fill="#4cc9f0" font-weight="700">7</text>
+<text x="224.0" y="92.0" font-size="9.5" fill="#728196">[</text>
+<text x="360.0" y="92.0" font-size="9.5" fill="#728196">]</text>
+<rect x="236" y="84.5" width="49.6" height="8" fill="#1fd48c" fill-opacity=".75"><animate attributeName="width" values="49.6;28.3;51.6;38.8;49.6" dur="5.9s" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/></rect>
+<text x="16.0" y="106.0" font-size="9.5" fill="#4cc9f0" font-weight="700">Mem</text>
+<rect x="46" y="98.5" width="93.0" height="8" fill="#1fd48c" fill-opacity=".75"/>
+<rect x="139.0" y="98.5" width="36.0" height="8" fill="#82aaff" fill-opacity=".6"/>
+<text x="396.0" y="106.0" font-size="9.5" fill="#d6dfe9" text-anchor="end">19.8G/64.0G</text>
+<rect x="10" y="118" width="392" height="15" fill="#1fd48c" fill-opacity=".85"/>
+<text x="16.0" y="129.0" font-size="9.5" fill="#0a0e14" font-weight="700" letter-spacing="0.5">PID</text>
+<text x="62.0" y="129.0" font-size="9.5" fill="#0a0e14" font-weight="700" letter-spacing="0.5">PROCESS</text>
+<text x="232.0" y="129.0" font-size="9.5" fill="#0a0e14" font-weight="700" text-anchor="end" letter-spacing="0.5">CPU%</text>
+<text x="282.0" y="129.0" font-size="9.5" fill="#0a0e14" font-weight="700" text-anchor="end" letter-spacing="0.5">MEM%</text>
+<text x="342.0" y="129.0" font-size="9.5" fill="#0a0e14" font-weight="700" text-anchor="end" letter-spacing="0.5">MSG/S</text>
+<text x="396.0" y="129.0" font-size="9.5" fill="#0a0e14" font-weight="700" text-anchor="end" letter-spacing="0.5">S</text>
+<text x="16.0" y="148.0" font-size="10" fill="#728196">9484</text>
+<text x="62.0" y="148.0" font-size="10.5" fill="#4cc9f0" font-weight="700">md_feed</text>
+<text x="232.0" y="148.0" font-size="10.5" fill="#ff5a6e" font-weight="700" text-anchor="end">100.0</text>
+<text x="282.0" y="148.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">1.2</text>
+<text x="342.0" y="148.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.42M</text>
+<text x="342.0" y="148.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.38M</text>
+<text x="342.0" y="148.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.51M</text>
+<text x="396.0" y="148.0" font-size="10.5" fill="#1fd48c" font-weight="700" text-anchor="end">R</text>
+<rect x="10" y="153" width="392" height="16" fill="#4cc9f0" fill-opacity=".14"/>
+<text x="16.0" y="165.0" font-size="10" fill="#728196">3803</text>
+<text x="62.0" y="165.0" font-size="10.5" fill="#4cc9f0" font-weight="700">as_mm</text>
+<text x="232.0" y="165.0" font-size="10.5" fill="#ff5a6e" font-weight="700" text-anchor="end">100.0</text>
+<text x="282.0" y="165.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">0.8</text>
+<text x="342.0" y="165.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.40M</text>
+<text x="342.0" y="165.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.36M</text>
+<text x="342.0" y="165.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.49M</text>
+<text x="396.0" y="165.0" font-size="10.5" fill="#1fd48c" font-weight="700" text-anchor="end">R</text>
+<text x="16.0" y="182.0" font-size="10" fill="#728196">6863</text>
+<text x="62.0" y="182.0" font-size="10.5" fill="#d6dfe9">risk_eng</text>
+<text x="232.0" y="182.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>12.4</text>
+<text x="232.0" y="182.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>14.1</text>
+<text x="232.0" y="182.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>11.8</text>
+<text x="282.0" y="182.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">0.6</text>
+<text x="342.0" y="182.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>3.2k</text>
+<text x="342.0" y="182.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>2.9k</text>
+<text x="342.0" y="182.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>3.6k</text>
+<text x="396.0" y="182.0" font-size="10.5" fill="#728196" font-weight="700" text-anchor="end">S</text>
+<text x="16.0" y="199.0" font-size="10" fill="#728196">8722</text>
+<text x="62.0" y="199.0" font-size="10.5" fill="#d6dfe9">oms_gateway</text>
+<text x="232.0" y="199.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>8.1</text>
+<text x="232.0" y="199.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>9.3</text>
+<text x="232.0" y="199.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>7.7</text>
+<text x="282.0" y="199.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">0.4</text>
+<text x="342.0" y="199.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>3.2k</text>
+<text x="342.0" y="199.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>2.9k</text>
+<text x="342.0" y="199.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>3.6k</text>
+<text x="396.0" y="199.0" font-size="10.5" fill="#728196" font-weight="700" text-anchor="end">S</text>
+<text x="16.0" y="216.0" font-size="10" fill="#728196">3264</text>
+<text x="62.0" y="216.0" font-size="10.5" fill="#d6dfe9">opt_flow</text>
+<text x="232.0" y="216.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>23.7</text>
+<text x="232.0" y="216.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>31.2</text>
+<text x="232.0" y="216.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>27.5</text>
+<text x="282.0" y="216.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">4.1</text>
+<text x="342.0" y="216.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>86k</text>
+<text x="342.0" y="216.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>91k</text>
+<text x="342.0" y="216.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>79k</text>
+<text x="396.0" y="216.0" font-size="10.5" fill="#1fd48c" font-weight="700" text-anchor="end">R</text>
+<text x="16.0" y="233.0" font-size="10" fill="#728196">7070</text>
+<text x="62.0" y="233.0" font-size="10.5" fill="#d6dfe9">backtester</text>
+<text x="232.0" y="233.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>64.2</text>
+<text x="232.0" y="233.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>71.8</text>
+<text x="232.0" y="233.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>58.9</text>
+<text x="282.0" y="233.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">9.7</text>
+<text x="342.0" y="233.0" font-size="10.5" fill="#728196" text-anchor="end">—</text>
+<text x="396.0" y="233.0" font-size="10.5" fill="#1fd48c" font-weight="700" text-anchor="end">R</text>
+<text x="16.0" y="250.0" font-size="10" fill="#728196">2627</text>
+<text x="62.0" y="250.0" font-size="10.5" fill="#d6dfe9">recorder</text>
+<text x="232.0" y="250.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>3.1</text>
+<text x="232.0" y="250.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>2.8</text>
+<text x="232.0" y="250.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>3.4</text>
+<text x="282.0" y="250.0" font-size="10.5" fill="#d6dfe9" text-anchor="end">2.2</text>
+<text x="342.0" y="250.0" font-size="10.5" fill="#d6dfe9" opacity="1" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.42M</text>
+<text x="342.0" y="250.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.38M</text>
+<text x="342.0" y="250.0" font-size="10.5" fill="#d6dfe9" opacity="0" text-anchor="end"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0.000;0.333;0.667;1.000" dur="6s" repeatCount="indefinite"/>1.51M</text>
+<text x="396.0" y="250.0" font-size="10.5" fill="#728196" font-weight="700" text-anchor="end">S</text>
+<rect width="412" height="264" rx="10" fill="url(#scan)"/>
+</svg>

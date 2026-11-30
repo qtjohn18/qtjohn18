@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" role="img" aria-label="Button: open qtjohn18/algos, free open-source trading strategies with full source and write-ups">
+<title>Button: open qtjohn18/algos, free open-source trading strategies with full source and write-ups</title>
+<style>
+text{font-family:ui-monospace,'JetBrains Mono','Fira Code','Cascadia Code',Consolas,Menlo,'Courier New',monospace}
+.o{animation:show .25s ease-out both}
+.f{animation:show .35s ease-out both}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.blink{animation:blink 1.05s step-end infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.grow{animation:grow .7s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:0 50%}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pop{animation:pop .5s ease-out both;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
+
+.sh{animation:sh 3.2s ease-in-out 1s infinite}
+@keyframes sh{0%{transform:translateX(-140px)}55%,100%{transform:translateX(220px)}}
+.arr{animation:arr 1.4s ease-in-out infinite}
+@keyframes arr{0%,100%{transform:none}50%{transform:translateX(4px)}}
+</style>
+<defs><clipPath id="bt"><rect width="840" height="64" rx="10"/></clipPath><filter id="glow2" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="shg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="bgg" x1="0" x2="1"><stop offset="0" stop-color="#ffb02e" stop-opacity=".10"/><stop offset=".6" stop-color="#ffb02e" stop-opacity=".02"/><stop offset="1" stop-color="#ffb02e" stop-opacity="0"/></linearGradient><clipPath id="btn"><rect x="644" y="14" width="176" height="36" rx="6"/></clipPath></defs>
+<g clip-path="url(#bt)">
+<rect width="840" height="64" fill="#0a0e14"/>
+<rect width="840" height="64" fill="url(#bgg)"/>
+<rect width="4" height="64" fill="#ffb02e"/>
+</g>
+<rect x=".5" y=".5" width="839" height="63" rx="10" fill="none" stroke="#ffb02e" stroke-opacity=".55"/>
+<g filter="url(#glow2)"><path d="M24,22 h12 l4,4 h16 v20 h-32 z" fill="none" stroke="#ffb02e" stroke-width="1.6" stroke-linejoin="round"/><path d="M24,30 h32" stroke="#ffb02e" stroke-width="1.2" opacity=".6"/></g>
+<text x="72.0" y="29.0" font-size="15" fill="#d6dfe9" font-weight="700" letter-spacing="0.5">qtjohn18 / algos</text>
+<text x="235.5" y="29.0" font-size="9.5" fill="#1fd48c" font-weight="700" letter-spacing="1.2">PUBLIC · MIT</text>
+<text x="72.0" y="48.0" font-size="11" fill="#728196">free, open-source strategies I&#x27;ve built · LE-MR · FGBL-30S · source + write-ups</text>
+<g filter="url(#glow2)"><rect x="644" y="14" width="176" height="36" rx="6" fill="#ffb02e"/></g>
+<g clip-path="url(#btn)"><rect class="sh" x="644" y="14" width="70" height="36" fill="url(#shg)" transform="skewX(-20)"/></g>
+<text x="724.0" y="37.0" font-size="13" fill="#0a0e14" font-weight="700" text-anchor="middle" letter-spacing="2">OPEN REPO</text>
+<g class="arr"><text x="794.0" y="37.5" font-size="15" fill="#0a0e14" font-weight="700">▸</text></g>
+</svg>
