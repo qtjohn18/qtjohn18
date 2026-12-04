@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Terminal window. Alexandru Bucur, quant developer building trading systems. whoami: quant developer building trading infrastructure end to end. Markets: options, futures, crypto, stocks. Systems: options, HFT, market making, prop firm cycling, macro/news. Venues: IBKR and NinjaTrader 8. Stack: Python, C++, Rust, C#.">
+<img src="assets/header.svg" width="100%" alt="Terminal window. Alexandru Bucur, quant researcher building trading systems. whoami: quant researcher building trading infrastructure end to end. Markets: options, futures, crypto, stocks. Systems: options, HFT, market making, prop firm cycling, macro/news. Venues: IBKR and NinjaTrader 8. Stack: Python, C++, Rust, C#.">
 
 <img src="assets/ticker.svg" width="100%" alt="Scrolling ticker tape: Python, C++, Rust, C#, IBKR API, NinjaTrader, options, futures, crypto, stocks, HFT, market making, prop firm cycling, macro/news, backtesting, execution, options flow.">
 

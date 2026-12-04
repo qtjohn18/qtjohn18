@@ -255,7 +255,7 @@ def header():
     b.append(text(NX, NY, NAME, fill=CYAN, cls="g2", **name_attrs))
     b.append(f'<g clip-path="url(#sl1)">{text(NX, NY, NAME, fill=TEXT, cls="g3", **name_attrs)}</g>')
     b.append(f'<g clip-path="url(#sl2)">{text(NX, NY, NAME, fill=AMBER, cls="g4", **name_attrs)}</g>')
-    b.append(text(34, 111, "QUANT DEVELOPER  ·  TRADING SYSTEMS", 12.5, DIM, ls=2.5))
+    b.append(text(34, 111, "QUANT RESEARCHER  ·  TRADING SYSTEMS", 12.5, DIM, ls=2.5))
 
     b.append(f'<line x1="556.5" y1="52" x2="556.5" y2="114" stroke="{BORDER}"/>')
     rx, vx = 576, 662
@@ -288,7 +288,7 @@ def header():
     fs, per, x0 = 14, 0.06, 54
     script = [
         ("whoami", 0.6,
-         "quant developer — building trading infrastructure end to end", TEXT),
+         "quant researcher — building trading infrastructure end to end", TEXT),
         ("cat markets.txt", 1.8, "options · futures · crypto · stocks", AMBER),
         ("ls ~/systems", 3.4,
          "options/  hft/  market-making/  prop-firm-cycling/  macro-news/", CYAN),
@@ -312,7 +312,7 @@ def header():
     # CRT sweep + vignette
     b.append(f'<g clip-path="url(#win)"><rect class="sweep" y="-90" width="{W}" height="90" fill="url(#sw)"/>'
              f'<rect width="{W}" height="{H}" fill="url(#vig)"/></g>')
-    return doc(W, H, "Terminal: Alexandru Bucur, quant developer",
+    return doc(W, H, "Terminal: Alexandru Bucur, quant researcher",
                css, defs, b)
 
 
